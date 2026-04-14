@@ -1,6 +1,6 @@
-/home/leo/MyOrbbecApp/build/CMakeFiles/rebuild_cache.dir
-/home/leo/MyOrbbecApp/build/CMakeFiles/edit_cache.dir
-/home/leo/MyOrbbecApp/build/CMakeFiles/MyOrbbecApp.dir
-/home/leo/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/rebuild_cache.dir
-/home/leo/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/edit_cache.dir
-/home/leo/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/ob_examples_utils.dir
+/home/debian/MyOrbbecApp/build/CMakeFiles/MyOrbbecApp.dir
+/home/debian/MyOrbbecApp/build/CMakeFiles/edit_cache.dir
+/home/debian/MyOrbbecApp/build/CMakeFiles/rebuild_cache.dir
+/home/debian/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/ob_examples_utils.dir
+/home/debian/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/edit_cache.dir
+/home/debian/MyOrbbecApp/build/lib/orbbecsdk/utils/CMakeFiles/rebuild_cache.dir

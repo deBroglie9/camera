@@ -6,19 +6,6 @@
 #include "utils.hpp"
 #include "utils_opencv.hpp"
 
-
-void printImuValue(OBFloat3D obFloat3d, uint64_t index, uint64_t timeStampUs, float temperature, OBFrameType type, const std::string &unitStr) {
-    std::cout << "frame index: " <<index << std::endl;
-    auto typeStr = ob::TypeHelper::convertOBFrameTypeToString(type);
-    std::cout << typeStr << " Frame: \n\r{\n\r"
-              << "  tsp = " << timeStampUs << "\n\r"
-              << "  temperature = " << temperature << "\n\r"
-              << "  " << typeStr << ".x = " << obFloat3d.x << unitStr << "\n\r"
-              << "  " << typeStr << ".y = " << obFloat3d.y << unitStr << "\n\r"
-              << "  " << typeStr << ".z = " << obFloat3d.z << unitStr << "\n\r"
-              << "}\n\r" << std::endl;
-}
-
 int main(void) try {
 
     // Create a pipeline with default device.
@@ -42,7 +29,6 @@ int main(void) try {
         if(frameSet == nullptr) {
             continue;
         }
-
         // get color frame from frameset.
         auto colorFrame = frameSet->getFrame(OB_FRAME_COLOR);
         // Render colorFrame.
