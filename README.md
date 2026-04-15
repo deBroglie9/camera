@@ -36,3 +36,7 @@ cmakelists相应修改
 使用Mobaxterm的x11进行图像回传显示
 
 参考 https://zhuanlan.zhihu.com/p/647850471 可以显示xclock即可运行程序
+
+
+**存储：**
+参考 https://github.com/orbbec/OrbbecSDK/blob/e48852213abec5591c616aeed66c54d253f601bc/examples/cpp/Sample-SaveToDisk/SaveToDisk.cpp 可以以cV::mat格式存储并imwrite保存图片
